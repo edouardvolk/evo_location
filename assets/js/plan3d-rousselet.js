@@ -339,8 +339,8 @@ function init(stage) {
   item(S.att, 'rise', T.win + 0.5, (g) => {                                                          // front door + intercom
     B(3.6, 0.01, 0.0, 4.36, 2.08, 0.045, M.white, g);
     [[3.51, 3.58], [4.38, 4.45]].forEach(([a, b]) => B(a, 0, 0, b, 2.17, 0.03, M.frameWhite, g)); B(3.51, 2.1, 0, 4.45, 2.17, 0.03, M.frameWhite, g);
-    [0.3, 1.05, 1.8].forEach((y) => B(3.62, y, 0.045, 3.66, y + 0.14, 0.06, M.frameWhite, g));
-    B(4.28, 0.95, 0.045, 4.32, 1.08, 0.055, M.steel, g); B(4.2, 1.0, 0.055, 4.32, 1.015, 0.08, M.steel, g);
+    [0.3, 1.05, 1.8].forEach((y) => B(4.30, y, 0.045, 4.34, y + 0.14, 0.06, M.frameWhite, g));     // hinges (east side)
+    B(3.64, 0.95, 0.045, 3.68, 1.08, 0.055, M.steel, g); B(3.64, 1.0, 0.055, 3.76, 1.015, 0.08, M.steel, g);   // handle (west side)
     B(3.42, 1.35, 0, 3.49, 1.58, 0.04, M.white, g);
   }, 0.7);
 
