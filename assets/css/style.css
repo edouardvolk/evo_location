@@ -216,8 +216,8 @@ section{ position:relative; }
 [data-reveal-delay="3"]{ transition-delay:.36s; }
 
 /* split heading words */
-.reveal-line{ display:block; overflow:hidden; }
-.reveal-line > span{ display:block; transform:translateY(110%); transition:transform 1.1s var(--ease); }
+.reveal-line{ display:block; overflow:hidden; padding-bottom:.16em; margin-bottom:-.16em; } /* room for descenders (g, p, y) */
+.reveal-line > span{ display:block; transform:translateY(125%); transition:transform 1.1s var(--ease); }
 .in .reveal-line > span, [data-reveal].in .reveal-line > span{ transform:none; }
 
 /* ---------- Lightbox ---------- */
