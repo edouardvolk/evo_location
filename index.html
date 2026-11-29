@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Two Fine Parisian Residences · Trocadéro & Dupleix</title>
-<meta name="description" content="Two beautifully appointed Paris apartments — a luminous studio by the Trocadéro and a characterful pied-à-terre in the 15th.">
+<title>Three Fine Parisian Residences · Trocadéro, Dupleix & Sèvres-Babylone</title>
+<meta name="description" content="Three beautifully appointed Paris apartments — a luminous studio by the Trocadéro, a characterful pied-à-terre in the 15th and a Left Bank hideaway by Sèvres-Babylone.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
@@ -12,14 +12,14 @@
 <style>
   /* generic landing extras */
   .landing-hero{ min-height:100vh; min-height:100svh; display:flex; align-items:center; justify-content:center; text-align:center; color:#fff; position:relative; overflow:hidden; }
-  .landing-hero .split{ position:absolute; inset:0; display:grid; grid-template-columns:1fr 1fr; z-index:-2; }
+  .landing-hero .split{ position:absolute; inset:0; display:grid; grid-template-columns:repeat(3,1fr); z-index:-2; }
   .landing-hero .split img{ width:100%; height:100%; object-fit:cover; }
   .landing-hero::after{ content:""; position:absolute; inset:0; background:rgba(20,18,15,.5); z-index:-1; }
-  /* On phones, two landscape photos squeezed into two half-screens crop badly.
+  /* On phones, landscape photos squeezed into narrow slices crop badly.
      Show a single, portrait-friendly image full screen instead. */
   @media(max-width:760px){
     .landing-hero .split{ grid-template-columns:1fr; }
-    .landing-hero .split img:first-child{ display:none; }
+    .landing-hero .split img:not(:last-child){ display:none; }
     .landing-hero .split img:last-child{ height:100%; object-position:center 32%; }
   }
   .prop-block{ padding-block:clamp(4rem,9vh,7rem); }
@@ -41,6 +41,7 @@
   <nav>
     <a class="navlink" href="#trocadero" data-en="Trocadéro" data-fr="Trocadéro">Trocadéro</a>
     <a class="navlink" href="#ginoux" data-en="Dupleix" data-fr="Dupleix">Dupleix</a>
+    <a class="navlink" href="#rousselet" data-en="Sèvres-Babylone" data-fr="Sèvres-Babylone">Sèvres-Babylone</a>
     <a href="#contact" data-en="Enquire" data-fr="Contact">Enquire</a>
   </nav>
 </header>
@@ -49,15 +50,16 @@
 <section class="landing-hero" id="top">
   <div class="split">
     <img src="trocadero/img/hero-trocadero.jpg" alt="Luminous studio by the Trocadéro">
+    <img src="rousselet/img/MI6A9270-Modifier.jpg" alt="Left Bank studio by Sèvres-Babylone">
     <img src="ginoux/img/MI6A3746-Modifier.jpg" alt="Characterful studio in the 15th">
   </div>
   <div class="wrap">
-    <span class="eyebrow" data-reveal data-en="Paris · Two Residences" data-fr="Paris · Deux Résidences" style="color:var(--gold-dim)">Paris · Two Residences</span>
+    <span class="eyebrow" data-reveal data-en="Paris · Three Residences" data-fr="Paris · Trois Résidences" style="color:var(--gold-dim)">Paris · Three Residences</span>
     <h1 data-reveal data-reveal-delay="1" style="margin-top:1rem">
-      <span class="reveal-line"><span data-en="Two homes," data-fr="Deux adresses,">Two homes,</span></span>
+      <span class="reveal-line"><span data-en="Three homes," data-fr="Trois adresses,">Three homes,</span></span>
       <span class="reveal-line"><span data-en="one art of living" data-fr="un même art de vivre">one art of living</span></span>
     </h1>
-    <p class="lead" data-reveal data-reveal-delay="2" style="margin:1.6rem auto 0;color:#e9e3d8" data-en="Two distinct Parisian apartments, each restored with care — discover them below." data-fr="Deux appartements parisiens singuliers, chacun rénové avec soin — découvrez-les ci-dessous.">Two distinct Parisian apartments, each restored with care — discover them below.</p>
+    <p class="lead" data-reveal data-reveal-delay="2" style="margin:1.6rem auto 0;color:#e9e3d8" data-en="Three distinct Parisian apartments, each restored with care — discover them below." data-fr="Trois appartements parisiens singuliers, chacun rénové avec soin — découvrez-les ci-dessous.">Three distinct Parisian apartments, each restored with care — discover them below.</p>
   </div>
   <div class="scrollcue"><span data-en="Scroll" data-fr="Défiler">Scroll</span><span class="l"></span></div>
 </section>
@@ -126,12 +128,45 @@
   </div>
 </section>
 
+<div class="wrap"><div class="prop-sep"></div></div>
+
+<!-- ============ ROUSSELET ============ -->
+<section id="rousselet">
+  <div class="prop-hero">
+    <img src="rousselet/img/MI6A9265.jpg" alt="The Rousselet studio" data-parallax="0.12">
+    <div class="pin">
+      <span class="eyebrow" data-reveal style="color:var(--gold-dim)">Paris 7 · Rue Rousselet</span>
+      <h2 data-reveal data-reveal-delay="1" style="font-size:clamp(2.4rem,6vw,4.4rem)">Sèvres-Babylone</h2>
+    </div>
+  </div>
+  <div class="prop-block">
+    <div class="wrap intro-grid">
+      <div data-reveal>
+        <span class="eyebrow" data-en="A Left Bank hideaway" data-fr="Un refuge rive gauche">A Left Bank hideaway</span>
+        <div class="rule"></div>
+        <p class="lead" data-en="On a quiet street of the 7th, a fully renovated studio with French windows, a gilt mirror and a deep blue library niche — a sofa that unfolds into a double bed, and Le Bon Marché a few minutes away." data-fr="Dans une rue paisible du 7e, un studio entièrement rénové avec portes-fenêtres, miroir doré et niche bibliothèque d'un bleu profond — un canapé qui se déplie en lit double, et le Bon Marché à quelques minutes.">On a quiet street of the 7th, a fully renovated studio with French windows, a gilt mirror and a deep blue library niche — a sofa that unfolds into a double bed, and Le Bon Marché a few minutes away.</p>
+        <a class="btn" href="rousselet/index.html" data-en="Discover the residence" data-fr="Découvrir la résidence">Discover the residence</a>
+      </div>
+      <div data-reveal data-reveal-delay="1">
+        <div class="mini-gallery" data-lightbox>
+          <a><img loading="lazy" src="rousselet/img/MI6A9270-Modifier.jpg" alt=""></a>
+          <a><img loading="lazy" src="rousselet/img/MI6A9250.jpg" alt=""></a>
+          <a><img loading="lazy" src="rousselet/img/MI6A9230.jpg" alt=""></a>
+          <a><img loading="lazy" src="rousselet/img/MI6A9275.jpg" alt=""></a>
+          <a><img loading="lazy" src="rousselet/img/MI6A9225.jpg" alt=""></a>
+          <a><img loading="lazy" src="rousselet/img/MI6A9315.jpg" alt=""></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- CONTACT -->
 <section class="section alt" id="contact">
   <div class="wrap contact">
     <span class="eyebrow" data-reveal data-en="Enquiries" data-fr="Renseignements">Enquiries</span>
     <h2 data-reveal data-reveal-delay="1" data-en="Plan your stay" data-fr="Préparez votre séjour">Plan your stay</h2>
-    <p class="lead" data-reveal data-reveal-delay="2" data-en="For availability and any questions about either residence, get in touch directly. We would be delighted to tell you more." data-fr="Pour les disponibilités et toute question sur l'une ou l'autre des résidences, contactez-nous directement. Nous serons ravis de vous en dire plus.">For availability and any questions about either residence, get in touch directly. We would be delighted to tell you more.</p>
+    <p class="lead" data-reveal data-reveal-delay="2" data-en="For availability and any questions about our residences, get in touch directly. We would be delighted to tell you more." data-fr="Pour les disponibilités et toute question sur nos résidences, contactez-nous directement. Nous serons ravis de vous en dire plus.">For availability and any questions about our residences, get in touch directly. We would be delighted to tell you more.</p>
     <div class="contact-cards">
       <div class="ccard" data-reveal>
         <span class="k" data-en="By email" data-fr="Par e-mail">By email</span>
@@ -148,7 +183,7 @@
 <!-- FOOTER -->
 <footer class="footer">
   <div class="brand">EVO</div>
-  <p class="meta" data-en="Fine Parisian Residences · Trocadéro &amp; Dupleix" data-fr="Résidences parisiennes d'exception · Trocadéro &amp; Dupleix">Fine Parisian Residences · Trocadéro &amp; Dupleix</p>
+  <p class="meta" data-en="Fine Parisian Residences · Trocadéro, Dupleix &amp; Sèvres-Babylone" data-fr="Résidences parisiennes d'exception · Trocadéro, Dupleix &amp; Sèvres-Babylone">Fine Parisian Residences · Trocadéro, Dupleix &amp; Sèvres-Babylone</p>
   <p class="meta"><a href="mailto:scivolker@gmail.com">scivolker@gmail.com</a> · <a href="tel:+33660034949">+33 6 60 03 49 49</a></p>
 
   <div class="lang" role="group" aria-label="Language">
